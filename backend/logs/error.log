@@ -1,0 +1,22 @@
+[2026-09-09 20:00:44] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:00:59] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:01:14] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:01:29] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:01:44] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:01:59] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:02:14] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:02:29] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:02:44] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:02:59] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:03:14] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:03:31] [31merror[39m: MQTT error: connack timeout
+[2026-09-09 20:04:39] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:04:44] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:04:49] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:04:54] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:04:59] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:05:04] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:05:09] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:05:14] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 20:05:19] [31merror[39m: AI anomaly detection failed: connect ECONNREFUSED ::1:8000; connect ECONNREFUSED 127.0.0.1:8000
+[2026-09-09 22:20:04] [31merror[39m: MQTT error: read ECONNRESET

@@ -1,0 +1,17 @@
+{
+  "name": "smartcivic-sensor-simulator",
+  "version": "1.0.0",
+  "description": "SmartCivic IoT Sensor Simulator",
+  "main": "src/simulator.js",
+  "scripts": {
+    "start": "node src/simulator.js",
+    "dev": "nodemon src/simulator.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.1",
+    "mqtt": "^5.3.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
